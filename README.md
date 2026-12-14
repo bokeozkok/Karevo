@@ -1,34 +1,36 @@
 # Karevo
 
-Karevo, kameradan veya galeriden karekod ve barkod okuyan bir web uygulamasıdır. Görüntüler cihazında işlenir. Kendi kodlarını da oluşturup PNG veya SVG olarak kaydedebilirsin.
+**English** · [Türkçe](README.tr.md)
 
-**[Karevo’yu ZIP olarak indir](https://github.com/bokeozkok/Karevo/archive/refs/heads/main.zip)**
+Karevo reads QR codes and barcodes from your camera or an image file. It processes images on your device. You can also generate codes and save them as PNG or SVG files.
 
-## Bilgisayarda çalıştırma
+**[Download Karevo as a ZIP](https://github.com/bokeozkok/Karevo/archive/refs/heads/main.zip)**
 
-Yerel sunucuyu çalıştırmak için bilgisayarında Node.js kurulu olmalı. [Node.js’i indir](https://nodejs.org/en/download)
+## Run Karevo on your computer
 
-1. ZIP dosyasını çıkar. `Karevo-main` klasörünü aç ve bu klasörde Terminal veya PowerShell’i başlat.
-2. Yerel sunucuyu şu komutla başlat.
+The included local server uses Node.js. [Download Node.js](https://nodejs.org/en/download)
+
+1. Extract the ZIP and open a terminal or PowerShell in the `Karevo-main` folder.
+2. Start the local server.
 
    ```sh
    node karevo-yerel.cjs
    ```
 
-3. Terminal açıkken aynı bilgisayarın tarayıcısında [Karevo’yu aç](http://127.0.0.1:8765/).
-4. **Tara** sekmesinde **Kamerayı aç** düğmesine basıp kamera erişimine izin ver veya **Galeri** ile bir görsel seç.
+3. Leave the terminal open and [open Karevo in your browser](http://127.0.0.1:8765/) on the same computer.
+4. In the **Scan** tab, select **Start camera** and allow camera access, or select **Gallery** to scan an image file.
 
-Sunucuyu durdurmak için terminalde `Ctrl+C` tuşlarına bas.
+Press `Ctrl+C` in the terminal to stop the server.
 
-## Desteklenen kodlar
+## Supported formats
 
-| İşlem | Biçimler |
+| Action | Formats |
 | --- | --- |
-| Okuma | QR, Data Matrix, Aztec, Code 39, Code 128, EAN-13, UPC-A |
-| Oluşturma | QR, Code 128, EAN-13, UPC-A |
+| Scan | QR Code, Data Matrix, Aztec, Code 39, Code 128, EAN-13, UPC-A |
+| Generate | QR Code, Code 128, EAN-13, UPC-A |
 
-**Oluştur** sekmesinde bağlantı, metin, Wi-Fi ağı, kişi kartı, e-posta, SMS, telefon numarası veya konum için QR kod hazırlayabilirsin.
+Use the **Generate** tab to make QR codes for links, plain text, Wi-Fi networks, contact cards, email, SMS, phone numbers, or coordinates.
 
-## Telefonda kullanım
+## Use a phone camera
 
-Telefon kamerasıyla taramak için `dist/` klasörünü HTTPS üzerinden yayımla ve siteyi telefonun tarayıcısında aç. [Yayına alma rehberi](YAYINA-ALMA.md)
+To use Karevo on a phone, serve the contents of `dist/` over HTTPS and open that address in the phone’s browser.
